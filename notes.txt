@@ -1,0 +1,6 @@
+To-Do List:
+ 1. Adding project description to README.MD
+ 2. Create html&css files
+ 3. Write sample SQL queries for my database
+ 4. Push the changes to github
+
