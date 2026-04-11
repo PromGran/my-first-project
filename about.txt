@@ -1,0 +1,4 @@
+This project is all about practising and understanding Git basics.
+Helps one to learn how to manage changes in a project.
+
+
